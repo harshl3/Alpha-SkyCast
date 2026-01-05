@@ -1,0 +1,40 @@
+name: wheather_b
+description: "A Weather app named Alpha SkyCast Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.4.0
+  provider: ^6.1.5
+  lottie: ^3.3.1
+  intl: ^0.20.2
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  shared_preferences: ^2.2.2
+  flutter_riverpod: ^2.4.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1   # ✅ for app icons
+
+flutter_icons:                       # ✅ launcher icon config
+  android: true
+  ios: true
+  image_path: "assets/weather_logo.png"      # replace with your own icon path
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/rain.json
+    - assets/snowfall.json
+    - assets/sunny.json
+    - assets/cloudy.json
